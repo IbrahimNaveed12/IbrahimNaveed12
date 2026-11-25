@@ -40,13 +40,28 @@
 
 ## 👨‍💻 About Me
 
-> **I write C, C++ and Java by hand to build real fundamentals, and I direct GenAI to ship larger web projects.** Every project below is tagged *Self-built*, *Internship* or *GenAI-built*, so you always know who wrote what.
+```js
+const ibrahim = {
+  role:          "Software Engineering Student @ COMSATS Lahore",
+  internship:    "Django Remote Intern @ Jamwah Studios (Nov to Dec 2026)",
+  writesBy:      ["C", "C++", "Java"],
+  learning:      ["Python", "Django", "Git & GitHub workflows", "Linux CLI"],
+  buildsWith:    "GenAI tools, for larger web projects I direct and ship myself",
+  openTo:        ["collaboration", "study groups", "hackathons"],
+  habit:         "Commit something every single day",
+  nextMilestone: "Ship a complete end-to-end Django project",
+};
+```
+
+I write **C, C++ and Java** by hand to build real fundamentals, and I use **GenAI** to build and ship larger web projects such as the NEXUS banking platform and a scientific calculator, both live online. Right now I am adding **Python and Django** through a 4-week remote internship.
+
+> Every project below is tagged **Self-built**, **Internship** or **GenAI-built**, so you always know who wrote what.
 
 <table>
   <tr>
     <td width="33%" valign="top">
       <h4>🔭 Right now</h4>
-      Django internship at <b>Jamwah Studios</b>, working on models, database and CRUD.
+      Django internship at <b>Jamwah Studios</b>, now on authentication and REST APIs.
     </td>
     <td width="33%" valign="top">
       <h4>🌱 Learning</h4>
@@ -58,23 +73,6 @@
     </td>
   </tr>
 </table>
-
-<details>
-<summary><b>⚡ Quick facts (click to expand)</b></summary>
-
-```js
-const ibrahim = {
-  role:          "Software Engineering Student @ COMSATS Lahore",
-  internship:    "Django Remote Intern @ Jamwah Studios (10 Nov to 10 Dec 2026)",
-  writesBy:      ["C", "C++", "Java"],
-  learning:      ["Python", "Django", "Git & GitHub", "Linux CLI"],
-  buildsWith:    "GenAI tools, for larger web projects I direct and ship myself",
-  openTo:        ["collaboration", "study groups", "hackathons"],
-  habit:         "Commit something every single day",
-};
-```
-
-</details>
 
 ---
 
@@ -142,15 +140,15 @@ const ibrahim = {
 A 4-week program of three weekly builds plus a capstone, reviewed through GitHub.
 
 <p>
-  <img src="https://img.shields.io/badge/Progress-Week_2_of_4-f0ad4e?style=for-the-badge" alt="Progress: Week 2 of 4" />
-  <code>▰▰▰▰▱▱▱▱</code> &nbsp;<b>~50%</b>
+  <img src="https://img.shields.io/badge/Progress-Week_3_of_4-f0ad4e?style=for-the-badge" alt="Progress: Week 3 of 4" />
+  <code>▰▰▰▰▰▰▱▱</code> &nbsp;<b>~75%</b>
 </p>
 
 | Week | Focus | Status |
 |:-:|---|:-:|
 | **1** | Python, Git, virtual environments, MTV (URLs, views, templates), static files | ![Completed](https://img.shields.io/badge/-Completed-2ea44f?style=flat-square) |
-| **2** | Models, database and CRUD | ![In progress](https://img.shields.io/badge/-In_progress-f0ad4e?style=flat-square) |
-| **3** | Authentication and REST APIs | ![Upcoming](https://img.shields.io/badge/-Upcoming-0A66C2?style=flat-square) |
+| **2** | Models, database and CRUD | ![Completed](https://img.shields.io/badge/-Completed-2ea44f?style=flat-square) |
+| **3** | Authentication and REST APIs | ![In progress](https://img.shields.io/badge/-In_progress-f0ad4e?style=flat-square) |
 | **4** | Final project and deployment | ![Upcoming](https://img.shields.io/badge/-Upcoming-0A66C2?style=flat-square) |
 
 ---
@@ -184,10 +182,11 @@ A 4-week program of three weekly builds plus a capstone, reviewed through GitHub
 | Focus | Status |
 |---|:-:|
 | Django internship, Week 1 (portfolio website) | ![Completed](https://img.shields.io/badge/-Completed-2ea44f?style=flat-square) |
-| Django internship, Week 2 (models, database, CRUD) | ![In progress](https://img.shields.io/badge/-In_progress-f0ad4e?style=flat-square) |
+| Django internship, Week 2 (models, database, CRUD) | ![Completed](https://img.shields.io/badge/-Completed-2ea44f?style=flat-square) |
+| Django internship, Week 3 (authentication, REST APIs) | ![In progress](https://img.shields.io/badge/-In_progress-f0ad4e?style=flat-square) |
 | Python fundamentals · [python-foundations](https://github.com/IbrahimNaveed12/python-foundations) | ![Active](https://img.shields.io/badge/-Active-2ea44f?style=flat-square) |
 | C, C++ and Java (OOP) | ![Active](https://img.shields.io/badge/-Active-2ea44f?style=flat-square) |
-| Django internship, Weeks 3 and 4 (auth, REST APIs, capstone) | ![Next](https://img.shields.io/badge/-Next-0A66C2?style=flat-square) |
+| Django internship, Week 4 (final project, deployment) | ![Next](https://img.shields.io/badge/-Next-0A66C2?style=flat-square) |
 | First complete end-to-end Django project | ![Next](https://img.shields.io/badge/-Next-0A66C2?style=flat-square) |
 
 ---
@@ -221,4 +220,4 @@ Open to **collaboration, study groups and hackathons**. If you're building somet
 <!-- ═══════════════ FOOTER ═══════════════ -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" alt="footer" />
-<
+</p>
