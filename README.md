@@ -124,6 +124,7 @@ I write **C, C++ and Java** by hand to build real fundamentals, and I use **GenA
 | | Project | What it is | Stack |
 |:-:|---|---|:-:|
 | 📚 | [**Library Management System**](https://github.com/IbrahimNaveed12/java-codefiles/tree/main/library-management-system) | Books, members and borrow/return workflows, designed and written by me | ![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) |
+| 📚 | [**ATM System**](https://github.com/IbrahimNaveed12/java-codefiles/tree/main/Atm%20System) | ATM system that deposits withdraw money, withdraw with multiple of 500 designed , real world atm system written by me | ![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) |
 | ☕ | [**java-codefiles**](https://github.com/IbrahimNaveed12/java-codefiles) | Core Java, problem solving and OOP practice | ![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) |
 | 🐍 | [**python-foundations**](https://github.com/IbrahimNaveed12/python-foundations) | Syntax drills and problem-solving scripts in numbered folders · *in progress* | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) |
 | 🔠 | [**c-pattern-mastery**](https://github.com/IbrahimNaveed12/c-pattern-mastery) | Star, number, character and advanced loop patterns for logic building | ![C](https://img.shields.io/badge/-C-00599C?style=flat-square&logo=c&logoColor=white) |
