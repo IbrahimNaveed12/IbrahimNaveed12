@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=00C4CC&center=true&vCenter=true&width=720&lines=Django+Intern+%40+Jamwah+Studios;Strong+foundations+in+C%2C+C%2B%2B+%26+Java;Learning+Python+%26+Django+by+building;Shipping+real+projects%2C+not+just+tutorials" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=00C4CC&center=true&vCenter=true&repeat=true&width=720&lines=Django+Intern+%40+Jamwah+Studios;Strong+foundations+in+C%2C+C%2B%2B+%26+Java;Learning+Python+%26+Django+by+building;Shipping+real+projects%2C+not+just+tutorials" alt="Typing animation" />
 </p>
 
 <p align="center">
@@ -25,6 +25,7 @@
   <img src="https://komarev.com/ghpvc/?username=IbrahimNaveed12&label=Profile+views&color=00C4CC&style=flat-square" alt="Profile views" />
   <img src="https://img.shields.io/github/followers/IbrahimNaveed12?style=flat-square&logo=github&color=24292e" alt="Followers" />
   <img src="https://img.shields.io/github/stars/IbrahimNaveed12?style=flat-square&logo=github&color=24292e&label=Stars" alt="Stars" />
+  <img src="https://img.shields.io/github/last-commit/IbrahimNaveed12/django-week2-task-manager?style=flat-square&logo=git&color=24292e&label=Last+commit" alt="Last commit" />
 </p>
 
 <p align="center">
@@ -53,9 +54,9 @@ const ibrahim = {
 };
 ```
 
-I write **C, C++ , Python and Java** by hand to build real fundamentals, and I use **GenAI** to build and ship larger web projects such as the NEXUS banking platform and a scientific calculator, both live online. Right now I am adding **Python and Django** through a 4-week remote internship.
+I write **C, C++, Python and Java** by hand to build real fundamentals, and I use **GenAI** to build and ship larger web projects such as the NEXUS banking platform and a scientific calculator, both live online. Right now I am adding **Python and Django** through a 4-week remote internship.
 
-> Every project below is tagged **Self-built**, **Internship** or **GenAI-built**, so you always know who wrote what.
+> 🏷️ Every project below is tagged **Self-built**, **Internship** or **GenAI-built**, so you always know who wrote what.
 
 <table>
   <tr>
@@ -83,25 +84,6 @@ I write **C, C++ , Python and Java** by hand to build real fundamentals, and I u
 <table>
   <tr>
     <td width="50%" valign="top">
-      <td width="50%" valign="top">
-      <h3>🌐 Personal Portfolio</h3>
-      <p>A four-page personal portfolio website featuring <b>Home</b>, <b>About</b>, <b>Projects</b>, and <b>Contact</b> views. Built using modular Django template inheritance (<code>base.html</code>) and custom static styling to showcase my academic background, skills, and repositories.</p>
-      <img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-      <img src="https://img.shields.io/badge/-Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django" />
-      <img src="https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-      <img src="https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" /><br/><br/>
-      <a href="https://muhammadibrahimnaveed.vercel.app/"><img src="https://img.shields.io/badge/▶_Live_Demo-00C4CC?style=for-the-badge" alt="Live demo" /></a>
-      <a href="https://github.com/IbrahimNaveed12/django-week1"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github" alt="Code" /></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>✅ Task Manager</h3>
-      <p>A responsive to-do and task management web app with full <b>CRUD</b> workflows, title search, status filtering (<b>All</b>, <b>Pending</b>, <b>Done</b>), and optional image attachments. Powered by <b>Django ORM</b> with custom <code>ModelForm</code> validation and a customized admin panel.</p>
-      <img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-      <img src="https://img.shields.io/badge/-Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django" />
-      <img src="https://img.shields.io/badge/-Bootstrap_5-7952B3?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap 5" />
-      <img src="https://img.shields.io/badge/-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" /><br/><br/>
-      <a href="https://github.com/IbrahimNaveed12/django-week2-task-manager"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github" alt="Code" /></a>
-    </td>
       <h3>🏦 NEXUS Neo-Banking</h3>
       <p>A 3D WebGL banking dashboard with a kinetic particle backdrop, a balance-driven <b>WealthSphere</b>, PIN lockdown after 3 failed attempts and synthesized Web Audio cues. It turns the rules of my own <code>ATM.java</code> (deposit rules, withdrawals in multiples of 500, PIN auth) into a spatial UI.</p>
       <img src="https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
@@ -126,19 +108,39 @@ I write **C, C++ , Python and Java** by hand to build real fundamentals, and I u
 
 <table>
   <tr>
-    <td valign="top">
-      <h3>🌐 Personal Portfolio Website <sup>Week 1</sup></h3>
-      <p>Home, About, Projects and Contact pages built on one shared base template (navbar and footer), with static CSS and images.</p>
-      <img src="https://img.shields.io/badge/-Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django" />
+    <td width="50%" valign="top">
+      <h3>🌐 Personal Portfolio <sup>Week 1</sup></h3>
+      <p>A four-page personal portfolio featuring <b>Home</b>, <b>About</b>, <b>Projects</b>, and <b>Contact</b> views. Built with modular Django template inheritance (<code>base.html</code>) and custom static styling to showcase my academic background, skills, and repositories.</p>
       <img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-      <img src="https://img.shields.io/badge/-Internship-2ea44f?style=flat-square" alt="Internship" />
-      <img src="https://img.shields.io/badge/-Completed-2ea44f?style=flat-square" alt="Completed" /><br/><br/>
+      <img src="https://img.shields.io/badge/-Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django" />
+      <img src="https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+      <img src="https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+      <img src="https://img.shields.io/badge/-Internship-2ea44f?style=flat-square" alt="Internship" /><br/><br/>
+      <a href="https://muhammadibrahimnaveed.vercel.app/"><img src="https://img.shields.io/badge/▶_Live_Demo-00C4CC?style=for-the-badge" alt="Live demo" /></a>
       <a href="https://github.com/IbrahimNaveed12/django-week1"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github" alt="Code" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>✅ Task Manager <sup>Week 2</sup></h3>
+      <p>A responsive to-do and task management app with full <b>CRUD</b> workflows, title search, status filtering (<b>All</b>, <b>Pending</b>, <b>Done</b>), and optional image attachments. Powered by <b>Django ORM</b> with custom <code>ModelForm</code> validation and a customized admin panel.</p>
+      <img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+      <img src="https://img.shields.io/badge/-Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django" />
+      <img src="https://img.shields.io/badge/-Bootstrap_5-7952B3?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap 5" />
+      <img src="https://img.shields.io/badge/-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
+      <img src="https://img.shields.io/badge/-Internship-2ea44f?style=flat-square" alt="Internship" /><br/><br/>
+      <a href="https://github.com/IbrahimNaveed12/django-week2-task-manager"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github" alt="Code" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <b>🔐 Week 3 · Authentication &amp; REST APIs</b> &nbsp;
+      <img src="https://img.shields.io/badge/-In_progress-f0ad4e?style=flat-square" alt="In progress" />
     </td>
   </tr>
 </table>
 
-### ✍️ Self-built Fundamentals
+<details>
+<summary><b>✍️ Self-built Fundamentals</b> · Java, Python, C and C++ (click to expand)</summary>
+<br/>
 
 | | Project | What it is | Stack |
 |:-:|---|---|:-:|
@@ -150,6 +152,8 @@ I write **C, C++ , Python and Java** by hand to build real fundamentals, and I u
 | 🔠 | [**c-pattern-mastery**](https://github.com/IbrahimNaveed12/c-pattern-mastery) | Star, number, character and advanced loop patterns for logic building | ![C](https://img.shields.io/badge/-C-00599C?style=flat-square&logo=c&logoColor=white) |
 | 📁 | [**c-code-files**](https://github.com/IbrahimNaveed12/c-code-files) | Exercises and core data structures to master pointers and memory allocation | ![C](https://img.shields.io/badge/-C-00599C?style=flat-square&logo=c&logoColor=white) |
 | ⚙️ | [**cpp-workspace**](https://github.com/IbrahimNaveed12/cpp-workspace) | Coursework, labs, practice programs and academic projects | ![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) |
+
+</details>
 
 ---
 
