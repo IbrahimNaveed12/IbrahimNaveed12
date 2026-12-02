@@ -44,7 +44,7 @@
 const ibrahim = {
   role:          "Software Engineering Student @ COMSATS Lahore",
   internship:    "Django Remote Intern @ Jamwah Studios (Nov to Dec 2026)",
-  writesBy:      ["C", "C++", "Java"],
+  writesBy:      ["C", "C++", "Java", "Python"],
   learning:      ["Python", "Django", "Git & GitHub workflows", "Linux CLI"],
   buildsWith:    "GenAI tools, for larger web projects I direct and ship myself",
   openTo:        ["collaboration", "study groups", "hackathons"],
@@ -53,7 +53,7 @@ const ibrahim = {
 };
 ```
 
-I write **C, C++ and Java** by hand to build real fundamentals, and I use **GenAI** to build and ship larger web projects such as the NEXUS banking platform and a scientific calculator, both live online. Right now I am adding **Python and Django** through a 4-week remote internship.
+I write **C, C++ , Python and Java** by hand to build real fundamentals, and I use **GenAI** to build and ship larger web projects such as the NEXUS banking platform and a scientific calculator, both live online. Right now I am adding **Python and Django** through a 4-week remote internship.
 
 > Every project below is tagged **Self-built**, **Internship** or **GenAI-built**, so you always know who wrote what.
 
@@ -83,6 +83,25 @@ I write **C, C++ and Java** by hand to build real fundamentals, and I use **GenA
 <table>
   <tr>
     <td width="50%" valign="top">
+      <td width="50%" valign="top">
+      <h3>🌐 Personal Portfolio</h3>
+      <p>A four-page personal portfolio website featuring <b>Home</b>, <b>About</b>, <b>Projects</b>, and <b>Contact</b> views. Built using modular Django template inheritance (<code>base.html</code>) and custom static styling to showcase my academic background, skills, and repositories.</p>
+      <img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+      <img src="https://img.shields.io/badge/-Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django" />
+      <img src="https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+      <img src="https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" /><br/><br/>
+      <a href="https://muhammadibrahimnaveed.vercel.app/"><img src="https://img.shields.io/badge/▶_Live_Demo-00C4CC?style=for-the-badge" alt="Live demo" /></a>
+      <a href="https://github.com/IbrahimNaveed12/django-week1"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github" alt="Code" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>✅ Task Manager</h3>
+      <p>A responsive to-do and task management web app with full <b>CRUD</b> workflows, title search, status filtering (<b>All</b>, <b>Pending</b>, <b>Done</b>), and optional image attachments. Powered by <b>Django ORM</b> with custom <code>ModelForm</code> validation and a customized admin panel.</p>
+      <img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+      <img src="https://img.shields.io/badge/-Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django" />
+      <img src="https://img.shields.io/badge/-Bootstrap_5-7952B3?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap 5" />
+      <img src="https://img.shields.io/badge/-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" /><br/><br/>
+      <a href="https://github.com/IbrahimNaveed12/django-week2-task-manager"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github" alt="Code" /></a>
+    </td>
       <h3>🏦 NEXUS Neo-Banking</h3>
       <p>A 3D WebGL banking dashboard with a kinetic particle backdrop, a balance-driven <b>WealthSphere</b>, PIN lockdown after 3 failed attempts and synthesized Web Audio cues. It turns the rules of my own <code>ATM.java</code> (deposit rules, withdrawals in multiples of 500, PIN auth) into a spatial UI.</p>
       <img src="https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
@@ -123,8 +142,9 @@ I write **C, C++ and Java** by hand to build real fundamentals, and I use **GenA
 
 | | Project | What it is | Stack |
 |:-:|---|---|:-:|
-| 📚 | [**Library Management System**](https://github.com/IbrahimNaveed12/java-codefiles/tree/main/library-management-system) | Books, members and borrow/return workflows, designed and written by me | ![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) |
-| 📚 | [**ATM System**](https://github.com/IbrahimNaveed12/java-codefiles/tree/main/Atm%20System) | ATM system that deposits withdraw money, withdraw with multiple of 500 designed , real world atm system written by me | ![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) |
+| 📚 | [**Library Management System**](https://github.com/IbrahimNaveed12/java-codefiles/tree/main/library-management-system) | Book catalog, member tracking, and issue/return workflows built from scratch in Java | ![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) |
+| 🎓 | [**Student Management System**](https://github.com/IbrahimNaveed12/java-codefiles/tree/main/student-management-system) | A console-based system to add, view, update, and manage student records, grades, and details, written in Java | ![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) |
+| 💳 | [**ATM System**](https://github.com/IbrahimNaveed12/java-codefiles/tree/main/Atm%20System) | Console-based ATM system with deposit handling and 500-denomination withdrawal validation, built from scratch | ![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) |
 | ☕ | [**java-codefiles**](https://github.com/IbrahimNaveed12/java-codefiles) | Core Java, problem solving and OOP practice | ![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) |
 | 🐍 | [**python-foundations**](https://github.com/IbrahimNaveed12/python-foundations) | Syntax drills and problem-solving scripts in numbered folders · *in progress* | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) |
 | 🔠 | [**c-pattern-mastery**](https://github.com/IbrahimNaveed12/c-pattern-mastery) | Star, number, character and advanced loop patterns for logic building | ![C](https://img.shields.io/badge/-C-00599C?style=flat-square&logo=c&logoColor=white) |
