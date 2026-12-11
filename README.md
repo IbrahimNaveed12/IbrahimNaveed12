@@ -1,10 +1,10 @@
 <!-- ═══════════════ HEADER ═══════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,50:A855F7,100:FF3DCB&height=260&section=header&text=Muhammad%20Ibrahim%20Naveed&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Software%20Engineering%20%C2%B7%20COMSATS%20Lahore%20%C2%B7%20Django%20%26%20Java&descSize=18&descAlignY=58" alt="Muhammad Ibrahim Naveed, Software Engineering student" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,50:A855F7,100:FF3DCB&height=260&section=header&text=Muhammad%20Ibrahim%20Naveed&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Software%20Engineering%20%C2%B7%20COMSATS%20Lahore%20%C2%B7%20Django%20and%20Java&descSize=18&descAlignY=58" alt="Muhammad Ibrahim Naveed, Software Engineering student" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=00E5FF&center=true&vCenter=true&repeat=true&width=760&lines=Django+Intern+%40+Jamwah+Studios;Building+Java+systems+from+scratch;Strong+foundations+in+C%2C+C%2B%2B+%26+Java;Learning+Python+%26+Django+by+building;Shipping+real+projects%2C+not+just+tutorials" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=00E5FF&center=true&vCenter=true&repeat=true&width=760&lines=Django+Intern+%40+Jamwah+Studios;Building+Java+systems+from+scratch;Strong+foundations+in+C%2C+C%2B%2B+and+Java;Learning+Python+and+Django+by+building;Shipping+real+projects%2C+not+just+tutorials" alt="Typing animation" />
 </p>
 
 <!--
@@ -48,6 +48,8 @@
 </p>
 
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,50:A855F7,100:FF3DCB&height=2" width="100%" alt="" /></p>
+
+<img src="https://i.pinimg.com/originals/e0/93/3c/e0933cfe30da2c82232d339dc0e64eb6.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
 
@@ -270,6 +272,12 @@ A 4-week program of three weekly builds plus a capstone, reviewed through GitHub
     <img alt="Contribution snake" src="https://raw.githubusercontent.com/IbrahimNaveed12/IbrahimNaveed12/output/github-snake-dark.svg" />
   </picture>
 </p>
+
+### 🏙️ 3D Contribution City
+
+<div align="center">
+  <img src="profile-3d-city.svg" alt="3D City" width="100%" />
+</div>
 
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,50:A855F7,100:FF3DCB&height=2" width="100%" alt="" /></p>
 
