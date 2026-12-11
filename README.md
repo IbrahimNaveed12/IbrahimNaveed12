@@ -49,7 +49,7 @@
 
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,50:A855F7,100:FF3DCB&height=2" width="100%" alt="" /></p>
 
-<img src="https://i.pinimg.com/originals/e0/93/3c/e0933cfe30da2c82232d339dc0e64eb6.gif" alt="Banner" width="100%" />
+<img src="assets/banner.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
 
