@@ -114,6 +114,17 @@ I write C, C++, Java and Python by hand to build real fundamentals, and I use Ge
       <a href="https://github.com/IbrahimNaveed12/Scientific-Calculator"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github" alt="Code" /></a>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>👤 Professional Portfolio</h3>
+      <p>My professional portfolio website: who I am, what I study, what I build and how to reach me, all in one place and deployed on Vercel.</p>
+      <img src="https://img.shields.io/badge/-Portfolio-00E5FF?style=flat-square&labelColor=0d1117" alt="Portfolio" />
+      <img src="https://img.shields.io/badge/-Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" /><br/><br/>
+      <a href="https://muhammadibrahimnaveed.vercel.app/"><img src="https://img.shields.io/badge/▶_Live_Demo-00E5FF?style=for-the-badge&labelColor=0d1117" alt="Live demo" /></a>
+      <a href="https://github.com/IbrahimNaveed12/Personal-Portfolio-Website"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github" alt="Code" /></a>
+    </td>
+    <td width="50%" valign="top"></td>
+  </tr>
 </table>
 
 ### 🐍 Django (Internship)
@@ -121,14 +132,14 @@ I write C, C++, Java and Python by hand to build real fundamentals, and I use Ge
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🌐 Personal Portfolio <sup>Week 1</sup></h3>
+      <h3>🌐 Portfolio Project <sup>Week 1</sup></h3>
       <p>A four-page personal portfolio featuring <b>Home</b>, <b>About</b>, <b>Projects</b>, and <b>Contact</b> views. Built with modular Django template inheritance (<code>base.html</code>) and custom static styling to showcase my academic background, skills, and repositories.</p>
       <img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
       <img src="https://img.shields.io/badge/-Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django" />
       <img src="https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
       <img src="https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
       <img src="https://img.shields.io/badge/-Internship-2ea44f?style=flat-square" alt="Internship" /><br/><br/>
-      <a href="https://muhammadibrahimnaveed.vercel.app/"><img src="https://img.shields.io/badge/▶_Live_Demo-00E5FF?style=for-the-badge&labelColor=0d1117" alt="Live demo" /></a>
+      <a href="https://muhammadibrahimnaveed01.vercel.app/"><img src="https://img.shields.io/badge/▶_Live_Demo-00E5FF?style=for-the-badge&labelColor=0d1117" alt="Live demo" /></a>
       <a href="https://github.com/IbrahimNaveed12/django-week1"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github" alt="Code" /></a>
     </td>
     <td width="50%" valign="top">
@@ -142,6 +153,18 @@ I write C, C++, Java and Python by hand to build real fundamentals, and I use Ge
       <a href="https://ibrahimnaveed12.pythonanywhere.com/tasks/"><img src="https://img.shields.io/badge/▶_Live_Demo-00E5FF?style=for-the-badge&labelColor=0d1117" alt="Live demo" /></a>
       <a href="https://github.com/IbrahimNaveed12/django-week2-task-manager"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github" alt="Code" /></a>
     </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📚 Bookstore API <sup>Week 3</sup></h3>
+      <p>The Week 3 build on authentication and REST APIs: a Django-powered bookstore API, deployed on Vercel.</p>
+      <img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+      <img src="https://img.shields.io/badge/-Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django" />
+      <img src="https://img.shields.io/badge/-Internship-2ea44f?style=flat-square" alt="Internship" /><br/><br/>
+      <a href="https://django-week3-bookstore-api.vercel.app/"><img src="https://img.shields.io/badge/▶_Live_Demo-00E5FF?style=for-the-badge&labelColor=0d1117" alt="Live demo" /></a>
+      <a href="https://github.com/IbrahimNaveed12/django-week3-bookstore-api"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github" alt="Code" /></a>
+    </td>
+    <td width="50%" valign="top"></td>
   </tr>
 </table>
 
@@ -205,8 +228,8 @@ A 4-week program of three weekly builds plus a capstone, reviewed through GitHub
 |---|---|---|
 | 1 | Python, Git, virtual environments, MTV (URLs, views, templates), static files | <img src="https://img.shields.io/badge/-Done-2ea44f?style=flat-square" alt="Done" /> |
 | 2 | Models, database and CRUD | <img src="https://img.shields.io/badge/-Done-2ea44f?style=flat-square" alt="Done" /> |
-| 3 | Authentication and REST APIs | <img src="https://img.shields.io/badge/-Repo_coming-f0ad4e?style=flat-square" alt="Repo coming" /> |
-| 4 | Final project and deployment | <img src="https://img.shields.io/badge/-Repo_coming-f0ad4e?style=flat-square" alt="Repo coming" /> |
+| 3 | Authentication and REST APIs | <img src="https://img.shields.io/badge/-Done-2ea44f?style=flat-square" alt="Done" /> |
+| 4 | Final project and deployment | <img src="https://img.shields.io/badge/-In_progress-f0ad4e?style=flat-square" alt="In progress" /> |
 
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,50:A855F7,100:FF3DCB&height=2" width="100%" alt="" /></p>
 
@@ -240,8 +263,8 @@ A 4-week program of three weekly builds plus a capstone, reviewed through GitHub
 |---|---|
 | Django internship, Week 1 (portfolio website) | <img src="https://img.shields.io/badge/-Done-2ea44f?style=flat-square" alt="Done" /> |
 | Django internship, Week 2 (models, database, CRUD) | <img src="https://img.shields.io/badge/-Done-2ea44f?style=flat-square" alt="Done" /> |
-| Django internship, Week 3 (authentication, REST APIs) | <img src="https://img.shields.io/badge/-Repo_coming-f0ad4e?style=flat-square" alt="Repo coming" /> |
-| Django internship, Week 4 (final project, deployment) | <img src="https://img.shields.io/badge/-Repo_coming-f0ad4e?style=flat-square" alt="Repo coming" /> |
+| Django internship, Week 3 (authentication, REST APIs) | <img src="https://img.shields.io/badge/-Done-2ea44f?style=flat-square" alt="Done" /> |
+| Django internship, Week 4 (final project, deployment) | <img src="https://img.shields.io/badge/-In_progress-f0ad4e?style=flat-square" alt="In progress" /> |
 | Java CLI systems (5 built, more on the way) | <img src="https://img.shields.io/badge/-Ongoing-00E5FF?style=flat-square&labelColor=0d1117" alt="Ongoing" /> |
 | Python fundamentals · python-foundations | <img src="https://img.shields.io/badge/-In_progress-f0ad4e?style=flat-square" alt="In progress" /> |
 | First complete end-to-end Django project | <img src="https://img.shields.io/badge/-Planned-6b7280?style=flat-square" alt="Planned" /> |
