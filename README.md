@@ -319,4 +319,4 @@ Open to collaboration, study groups and hackathons. If you're building something
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,50:A855F7,100:FF3DCB&height=120&section=footer" alt="footer" />
 </p>
 
-<!-- streak-guard: . -->
+<!-- streak-guard:  -->
